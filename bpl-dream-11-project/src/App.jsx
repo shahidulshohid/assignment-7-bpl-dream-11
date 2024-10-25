@@ -30,43 +30,46 @@ function App() {
   // choose player and store player
   const choosePlayer = (player) => {
     const isExist = storePlayer.find(
-      (previous) => previous.player_id === player.player_id);
-      
-      if(mainBalance <= 0){
-        toast.warning("Player Already Exist");
-      }
-    else if (isExist) {
+      (previous) => previous.player_id === player.player_id
+    );
+
+    if (mainBalance <= 0) {
+      toast.warning("Not enough money to buy this player. Claim some Credit");
+    } else if (isExist) {
       toast.warning("Player Already Exist");
-    }
-    else if(storePlayer.length === 6){
+    } else if (storePlayer.length === 6) {
       toast.warning("All ready you choose 6 players");
-    }
-    else{
-    setStorePlayer([...storePlayer, player]);
+    } else {
+      setStorePlayer([...storePlayer, player]);
     }
   };
 
   //handle remove button
-  const handleRemove = id => {
-    const updateStorePlayer = storePlayer.filter(player => player.player_id !== id)
-    setStorePlayer(updateStorePlayer)
-  }
+  const handleRemove = (id) => {
+    const updateStorePlayer = storePlayer.filter(
+      (player) => player.player_id !== id
+    );
+    setStorePlayer(updateStorePlayer);
+  };
 
   return (
-    <div className="w-11/12 mx-auto">
+    <div>
       {/* navbar */}
       <Navbar mainBalance={mainBalance}></Navbar>
-      {/* banner */}
-      <Banner handleMainBalance={handleMainBalance}></Banner>
-      {/* main part start here*/}
-      <PlayersContainer
-        handleToggleButton={handleToggleButton}
-        toggle={toggle}
-        choosePlayer={choosePlayer}
-        storePlayer={storePlayer} handleRemove={handleRemove}
-      ></PlayersContainer>
-      {/* footer section */}
-      <Footer></Footer>
+      <div className="w-11/12 mx-auto">
+        {/* banner */}
+        <Banner handleMainBalance={handleMainBalance}></Banner>
+        {/* main part start here*/}
+        <PlayersContainer
+          handleToggleButton={handleToggleButton}
+          toggle={toggle}
+          choosePlayer={choosePlayer}
+          storePlayer={storePlayer}
+          handleRemove={handleRemove}
+        ></PlayersContainer>
+        {/* footer section */}
+        <Footer></Footer>
+      </div>
     </div>
   );
 }
