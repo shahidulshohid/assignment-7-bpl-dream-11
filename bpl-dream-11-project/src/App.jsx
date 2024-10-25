@@ -5,6 +5,7 @@ import { useState } from "react";
 import PlayersContainer from "./components/PlayersContainer/PlayersContainer";
 import Footer from "./components/Footer/Footer";
 import { toast } from "react-toastify";
+import Newsletter from "./components/Newsletter/Newsletter";
 
 function App() {
   //main balance control from banner button
@@ -80,6 +81,8 @@ function App() {
           handleRemove={handleRemove}
           handlePriceBtn={handlePriceBtn}
         ></PlayersContainer>
+        {/* newsletter */}
+        <Newsletter></Newsletter>
         {/* footer section */}
         <Footer></Footer>
       </div>
