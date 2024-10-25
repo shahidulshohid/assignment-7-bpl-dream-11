@@ -2,6 +2,7 @@
 import PropTypes from 'prop-types';
 import logImg from "../../assets/logo.png";
 import { AiFillDollarCircle } from "react-icons/ai";
+
 const Navbar = ({mainBalance}) => {
   return (
     <div className="flex items-center justify-between mt-5 mb-12">

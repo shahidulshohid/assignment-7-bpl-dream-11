@@ -13,7 +13,7 @@ const Banner = ({handleMainBalance}) => {
             </div>
           <h1 className="text-4xl font-bold  my-3 text-gray-100">Assemble Your Ultimate Dream 11 Cricket Team </h1>
           <p className="mb-3 text-xl text-gray-400 font-bold">Beyond Boundaries Beyond Limits</p>
-          <button onClick={()=>handleMainBalance(60000)} className="btn bg-[#E7FE29]">Claim Free Credit</button>
+          <button onClick={()=>handleMainBalance(600000)} className="btn bg-[#E7FE29]">Claim Free Credit</button>
         </div>
       </div>
     </div>

@@ -1,45 +1,63 @@
-
-import './App.css'
-import Navbar from './components/Navbar/Navbar'
-import Banner from './components/Banner/Banner'
-import { useState } from 'react'
-import PlayersContainer from './components/PlayersContainer/PlayersContainer'
-import Footer from './components/Footer/Footer'
-import {toast } from 'react-toastify';
+import "./App.css";
+import Navbar from "./components/Navbar/Navbar";
+import Banner from "./components/Banner/Banner";
+import { useState } from "react";
+import PlayersContainer from "./components/PlayersContainer/PlayersContainer";
+import Footer from "./components/Footer/Footer";
+import { toast } from "react-toastify";
 
 function App() {
   //main balance control from banner button
-  const [mainBalance, setMainBalance] = useState(0)
-  const [toggle, setToggle] = useState(true)
-  
+  const [mainBalance, setMainBalance] = useState(0);
+  const [toggle, setToggle] = useState(true);
+  const [storePlayer, setStorePlayer] = useState([]);
+
   //handleMainBalance
   const handleMainBalance = (increaseBalance) => {
-    toast.success("Success message!");
-    setMainBalance(mainBalance + increaseBalance )
-  }
+    toast.success("Balance added success");
+    setMainBalance(mainBalance + increaseBalance);
+  };
 
   // handle toggle button
-  const handleToggleButton = (status) =>{
-    if(status === true){
-      setToggle(true)
+  const handleToggleButton = (status) => {
+    if (status === true) {
+      setToggle(true);
+    } else {
+      setToggle(false);
+    }
+  };
+
+  // choose player
+  const choosePlayer = (player) => {
+    const isExist = storePlayer.find(
+      (previous) => previous.player_id === player.player_id
+    );
+    if (isExist) {
+      toast.warning("Player Already Exist");
     }
     else{
-      setToggle(false)
+    setStorePlayer([...storePlayer, player]);
     }
-  }
+  };
+  console.log(storePlayer);
 
   return (
-    <div className='w-11/12 mx-auto'>
+    <div className="w-11/12 mx-auto">
       {/* navbar */}
       <Navbar mainBalance={mainBalance}></Navbar>
       {/* banner */}
       <Banner handleMainBalance={handleMainBalance}></Banner>
       {/* main part start here*/}
-      <PlayersContainer handleToggleButton={handleToggleButton} toggle={toggle}></PlayersContainer>
+      <PlayersContainer
+        handleToggleButton={handleToggleButton}
+        toggle={toggle}
+        choosePlayer={choosePlayer}
+        storePlayer={storePlayer}
+      ></PlayersContainer>
       {/* footer section */}
       <Footer></Footer>
     </div>
-  )
+  );
 }
 
-export default App
+export default App;

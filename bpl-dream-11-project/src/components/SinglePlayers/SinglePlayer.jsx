@@ -2,8 +2,7 @@ import PropTypes from "prop-types";
 import { FaUser } from "react-icons/fa";
 import { FaFlag } from "react-icons/fa";
 
-const SinglePlayer = ({ player }) => {
-  console.log(player);
+const SinglePlayer = ({ player, choosePlayer}) => {
   const {batting_type, bowling_type, bidding_price, country, image, name, role} = player
   return (
         <div className="border rounded-xl p-4">
@@ -33,7 +32,7 @@ const SinglePlayer = ({ player }) => {
         </div>
         <div className="flex justify-between items-center">
             <p className="text-gray-800 font-bold">Price: ${bidding_price}</p>
-            <button className="btn bg-transparent border text-sm font-semibold text-gray-600">Choose Player</button>
+            <button onClick={()=>choosePlayer(player)} className="btn bg-transparent border text-sm font-semibold text-gray-600">Choose Player</button>
         </div>
       </div>
     </div>
@@ -42,6 +41,7 @@ const SinglePlayer = ({ player }) => {
 
 SinglePlayer.propTypes = {
   player: PropTypes.array.isRequired,
+  choosePlayer:PropTypes.func.isRequired
 };
 
 export default SinglePlayer;
