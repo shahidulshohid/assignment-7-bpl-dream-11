@@ -4,6 +4,8 @@ import Navbar from './components/Navbar/Navbar'
 import Banner from './components/Banner/Banner'
 import { useState } from 'react'
 import PlayersContainer from './components/PlayersContainer/PlayersContainer'
+import Footer from './components/Footer/Footer'
+import {toast } from 'react-toastify';
 
 function App() {
   //main balance control from banner button
@@ -12,6 +14,7 @@ function App() {
   
   //handleMainBalance
   const handleMainBalance = (increaseBalance) => {
+    toast.success("Success message!");
     setMainBalance(mainBalance + increaseBalance )
   }
 
@@ -33,6 +36,8 @@ function App() {
       <Banner handleMainBalance={handleMainBalance}></Banner>
       {/* main part start here*/}
       <PlayersContainer handleToggleButton={handleToggleButton} toggle={toggle}></PlayersContainer>
+      {/* footer section */}
+      <Footer></Footer>
     </div>
   )
 }
