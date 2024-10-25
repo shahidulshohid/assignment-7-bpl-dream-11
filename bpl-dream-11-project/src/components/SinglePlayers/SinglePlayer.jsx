@@ -1,4 +1,6 @@
 import PropTypes from "prop-types";
+import { FaUser } from "react-icons/fa";
+import { FaFlag } from "react-icons/fa";
 
 const SinglePlayer = ({ player }) => {
   console.log(player);
@@ -12,19 +14,26 @@ const SinglePlayer = ({ player }) => {
             alt="Shoes"
           />
         </figure>
+        <div className="flex items-center gap-2 text-2xl font-bold my-3">
+        <FaUser />
         <h2>{name}</h2>
-        <div className="flex justify-between items-center border-b">
-            <p>{country}</p>
-            <button className="mb-4">{role}</button>
-        </div>
-        <h3>Rating</h3>
-        <div className="flex justify-between items-center">
-            <p>{batting_type}</p>
-            <p>{bowling_type}</p>
         </div>
         <div className="flex justify-between items-center">
-            <p>{bidding_price}</p>
-            <button>Change Player</button>
+            <div className="flex items-center gap-3">
+            <FaFlag className="text-gray-300" />
+            <p className="text-gray-400">{country}</p>
+            </div>
+            <button className="btn text-gray-600">{role}</button>
+        </div>
+        <hr className="my-3"/>
+        <h3 className="text-xl text-gray-900 font-bold">Rating</h3>
+        <div className="flex justify-between items-center my-3">
+            <p className="text-gray-800 font-semibold">{batting_type}</p>
+            <p className="text-gray-500 font-semibold">{bowling_type}</p>
+        </div>
+        <div className="flex justify-between items-center">
+            <p className="text-gray-800 font-bold">Price: ${bidding_price}</p>
+            <button className="btn bg-transparent border text-sm font-semibold text-gray-600">Choose Player</button>
         </div>
       </div>
     </div>
