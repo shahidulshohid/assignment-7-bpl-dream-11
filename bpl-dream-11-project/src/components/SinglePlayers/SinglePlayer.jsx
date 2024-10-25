@@ -7,7 +7,7 @@ const SinglePlayer = ({ player }) => {
         <div className="border rounded-xl p-4">
       <div className="card">
       <figure>
-          <img className="w-full h-96"
+          <img className="w-full h-96 rounded-xl"
             src={image}
             alt="Shoes"
           />
