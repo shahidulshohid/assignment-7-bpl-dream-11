@@ -38,8 +38,9 @@ function App() {
     } else if (isExist) {
       toast.warning("Player Already Exist");
     } else if (storePlayer.length === 6) {
-      toast.warning("All ready you choose 6 players");
+      toast.warning("All ready you have added 6 players");
     } else {
+      toast.success('Congrates!! You can choose player now')
       setStorePlayer([...storePlayer, player]);
     }
   };

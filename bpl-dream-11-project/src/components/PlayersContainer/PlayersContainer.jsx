@@ -14,7 +14,7 @@ const PlayersContainer = ({ handleToggleButton, toggle, choosePlayer, storePlaye
         </button>
       </div>
       {
-        toggle ? <AvailablePlayers choosePlayer={choosePlayer}></AvailablePlayers> : <SelectedPlayers storePlayer={storePlayer} handleRemove={handleRemove}></SelectedPlayers>
+        toggle ? <AvailablePlayers choosePlayer={choosePlayer}></AvailablePlayers> : <SelectedPlayers storePlayer={storePlayer} handleRemove={handleRemove} toggle={toggle} handleToggleButton={handleToggleButton}></SelectedPlayers>
       }
     </div>
   );

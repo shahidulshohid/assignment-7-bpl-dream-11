@@ -1,12 +1,13 @@
 
 import PropTypes from "prop-types";
-import { AiFillDollarCircle } from "react-icons/ai";
+import { MdDelete } from "react-icons/md";
 
 const SelectedPlayer = ({player, handleRemove}) => {
     console.log(player)
     const {image, name, role, player_id} = player
     return (
-        <div className="flex items-center justify-between my-6 border-b-2">
+        <div>
+            <div className="flex items-center justify-between my-6 border-b-2">
            <div className="flex items-center gap-6 mb-6">
            <img className="w-20 h-20 rounded-full" src={image} alt="" />
             <div>
@@ -15,8 +16,9 @@ const SelectedPlayer = ({player, handleRemove}) => {
             </div>
            </div>
            <button onClick={()=>handleRemove(player_id)} className="mb-6">
-           <AiFillDollarCircle className="text-xl text-yellow-500" />
+           <MdDelete className="text-3xl text-yellow-500" />
            </button>
+        </div>
         </div>
     );
 };

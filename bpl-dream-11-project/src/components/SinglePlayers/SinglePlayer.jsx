@@ -31,7 +31,7 @@ const SinglePlayer = ({ player, choosePlayer}) => {
             <p className="text-gray-500 font-semibold">{bowling_type}</p>
         </div>
         <div className="flex justify-between items-center">
-            <p className="text-gray-800 font-bold">Price: ${bidding_price}</p>
+            <button className="text-gray-800 font-bold">Price: ${bidding_price}</button>
             <button onClick={()=>choosePlayer(player)} className="btn bg-transparent border text-sm font-semibold text-gray-600">Choose Player</button>
         </div>
       </div>
