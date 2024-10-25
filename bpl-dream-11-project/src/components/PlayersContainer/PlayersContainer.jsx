@@ -4,7 +4,7 @@ import SelectedPlayers from "../SelectedPlayers/SelectedPlayers";
 
 const PlayersContainer = ({ handleToggleButton, toggle, choosePlayer, storePlayer, handleRemove, handlePriceBtn}) => {
   return (
-    <div className="mb-36">
+    <div>
       <div className="text-right my-12 sticky top-24 z-50">
         <button className={`${toggle ? 'active btn font-semibold text-xl' : 'btn font-semibold text-xl'}`} onClick={() => handleToggleButton(true)}>
           Available

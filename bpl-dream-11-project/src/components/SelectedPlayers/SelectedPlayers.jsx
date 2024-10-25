@@ -10,7 +10,7 @@ const SelectedPlayers = ({storePlayer, handleRemove, toggle, handleToggleButton}
                 storePlayer.map(player => <SelectedPlayer key={player.player_id} player={player}  handleRemove={handleRemove}></SelectedPlayer>)
             }
 
-            <button onClick={()=>handleToggleButton(true)} className="active btn font-semibold text-xl">Add More Player</button>
+            <button onClick={()=>handleToggleButton(true)} className="active btn font-semibold text-xl my-5">Add More Player</button>
             {
                 toggle ? <AvailablePlayers></AvailablePlayers> : ''
             }

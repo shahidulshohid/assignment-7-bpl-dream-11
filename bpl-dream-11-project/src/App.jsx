@@ -83,9 +83,9 @@ function App() {
         ></PlayersContainer>
         {/* newsletter */}
         <Newsletter></Newsletter>
+      </div>
         {/* footer section */}
         <Footer></Footer>
-      </div>
     </div>
   );
 }
