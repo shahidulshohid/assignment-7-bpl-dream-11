@@ -2,7 +2,7 @@ import PropTypes from "prop-types";
 import AvailablePlayers from "../AvailablePlayers/AvailablePlayers";
 import SelectedPlayers from "../SelectedPlayers/SelectedPlayers";
 
-const PlayersContainer = ({ handleToggleButton, toggle, choosePlayer, storePlayer, handleRemove}) => {
+const PlayersContainer = ({ handleToggleButton, toggle, choosePlayer, storePlayer, handleRemove, handlePriceBtn}) => {
   return (
     <div>
       <div className="text-right my-12 sticky top-24 z-50">
@@ -14,7 +14,7 @@ const PlayersContainer = ({ handleToggleButton, toggle, choosePlayer, storePlaye
         </button>
       </div>
       {
-        toggle ? <AvailablePlayers choosePlayer={choosePlayer}></AvailablePlayers> : <SelectedPlayers storePlayer={storePlayer} handleRemove={handleRemove} toggle={toggle} handleToggleButton={handleToggleButton}></SelectedPlayers>
+        toggle ? <AvailablePlayers choosePlayer={choosePlayer} handlePriceBtn={handlePriceBtn}></AvailablePlayers> : <SelectedPlayers storePlayer={storePlayer} handleRemove={handleRemove} toggle={toggle} handleToggleButton={handleToggleButton}></SelectedPlayers>
       }
     </div>
   );
@@ -26,6 +26,7 @@ PlayersContainer.propTypes = {
   choosePlayer: PropTypes.func.isRequired,
   storePlayer: PropTypes.array.isRequired,
   handleRemove: PropTypes.func.isRequired,
+  handlePriceBtn: PropTypes.func.isRequired,
 };
 
 export default PlayersContainer;

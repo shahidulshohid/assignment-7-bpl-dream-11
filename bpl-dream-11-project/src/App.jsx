@@ -53,6 +53,17 @@ function App() {
     setStorePlayer(updateStorePlayer);
   };
 
+  // handle price button 
+  const handlePriceBtn = (price) => {
+    if(mainBalance <= 0){
+      toast.warning('There is no enough money in main Balance')
+    }
+    else{
+      toast.success('Congrates to buy player from here')
+      setMainBalance(mainBalance - price)
+    }
+  }
+
   return (
     <div>
       {/* navbar */}
@@ -67,6 +78,7 @@ function App() {
           choosePlayer={choosePlayer}
           storePlayer={storePlayer}
           handleRemove={handleRemove}
+          handlePriceBtn={handlePriceBtn}
         ></PlayersContainer>
         {/* footer section */}
         <Footer></Footer>
