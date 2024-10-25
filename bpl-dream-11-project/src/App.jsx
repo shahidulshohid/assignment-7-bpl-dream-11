@@ -27,19 +27,30 @@ function App() {
     }
   };
 
-  // choose player
+  // choose player and store player
   const choosePlayer = (player) => {
     const isExist = storePlayer.find(
-      (previous) => previous.player_id === player.player_id
-    );
-    if (isExist) {
+      (previous) => previous.player_id === player.player_id);
+      
+      if(mainBalance <= 0){
+        toast.warning("Player Already Exist");
+      }
+    else if (isExist) {
       toast.warning("Player Already Exist");
+    }
+    else if(storePlayer.length === 6){
+      toast.warning("All ready you choose 6 players");
     }
     else{
     setStorePlayer([...storePlayer, player]);
     }
   };
-  console.log(storePlayer);
+
+  //handle remove button
+  const handleRemove = id => {
+    const updateStorePlayer = storePlayer.filter(player => player.player_id !== id)
+    setStorePlayer(updateStorePlayer)
+  }
 
   return (
     <div className="w-11/12 mx-auto">
@@ -52,7 +63,7 @@ function App() {
         handleToggleButton={handleToggleButton}
         toggle={toggle}
         choosePlayer={choosePlayer}
-        storePlayer={storePlayer}
+        storePlayer={storePlayer} handleRemove={handleRemove}
       ></PlayersContainer>
       {/* footer section */}
       <Footer></Footer>

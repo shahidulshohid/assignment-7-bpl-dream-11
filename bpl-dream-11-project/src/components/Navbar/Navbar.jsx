@@ -5,7 +5,7 @@ import { AiFillDollarCircle } from "react-icons/ai";
 
 const Navbar = ({mainBalance}) => {
   return (
-    <div className="flex items-center justify-between mt-5 mb-12">
+    <div className="flex items-center justify-between mt-5 mb-12 sticky top-0 z-50">
       <div>
         <img className="w-16 h-16" src={logImg} alt="" />
       </div>

@@ -6,7 +6,7 @@
         "image": "https://i.ibb.co.com/qpT85sT/images3.jpg",
         "role": "All-rounder",
         "batting_type": "Right-hand bat",
-        "bowling_type": "None",
+        "bowling_type": "Right-arm fast",
         "bidding_price": 24000
       },
       {
@@ -46,7 +46,7 @@
         "image": "https://i.ibb.co.com/P48SzfL/licensed-2image.jpg",
         "role": "Wicketkeeper-Batsman",
         "batting_type": "Right-hand bat",
-        "bowling_type": "None",
+        "bowling_type": "NoRight-arm fastne",
         "bidding_price": 20000
       },
       {
@@ -66,7 +66,7 @@
         "image": "https://i.ibb.co.com/Qmpb6z1/383166.webp",
         "role": "Batsman",
         "batting_type": "Left-hand bat",
-        "bowling_type": "None",
+        "bowling_type": "Right-arm fast",
         "bidding_price": 18000
       },
       {
