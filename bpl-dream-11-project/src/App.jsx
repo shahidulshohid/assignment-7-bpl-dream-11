@@ -15,7 +15,7 @@ function App() {
 
   //handleMainBalance
   const handleMainBalance = (increaseBalance) => {
-    toast.success("Balance added success");
+    toast.success("Credit Added to your Account");
     setMainBalance(mainBalance + increaseBalance);
   };
 
@@ -36,13 +36,15 @@ function App() {
 
     if (mainBalance <= 0) {
       toast.warning("Not enough money to buy this player. Claim some Credit");
-    } else if (isExist) {
-      toast.warning("Player Already Exist");
+    }
+     else if (isExist) {
+      toast.warning("Player Already Selected");
     } else if (storePlayer.length === 6) {
       toast.warning("All ready you have added 6 players");
     } else {
       toast.success('Congrates!! You can choose player now')
       setStorePlayer([...storePlayer, player]);
+      setMainBalance(mainBalance - player.bidding_price)
     }
   };
 
@@ -52,18 +54,8 @@ function App() {
       (player) => player.player_id !== id
     );
     setStorePlayer(updateStorePlayer);
+    toast.warning("Player Removed");
   };
-
-  // handle price button 
-  const handlePriceBtn = (price) => {
-    if(mainBalance <= 0){
-      toast.warning('There is no enough money in main Balance')
-    }
-    else{
-      toast.success('Congrates to buy player from here')
-      setMainBalance(mainBalance - price)
-    }
-  }
 
   return (
     <div>
@@ -79,7 +71,6 @@ function App() {
           choosePlayer={choosePlayer}
           storePlayer={storePlayer}
           handleRemove={handleRemove}
-          handlePriceBtn={handlePriceBtn}
         ></PlayersContainer>
         {/* newsletter */}
         <Newsletter></Newsletter>
