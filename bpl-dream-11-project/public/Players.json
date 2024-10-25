@@ -1,0 +1,104 @@
+[
+      {
+        "player_id": 1,
+        "name": "Shakib Al Hasan",
+        "country": "Bangladesh",
+        "image": "https://i.ibb.co.com/qpT85sT/images3.jpg",
+        "role": "All-rounder",
+        "batting_type": "Right-hand bat",
+        "bowling_type": "None",
+        "bidding_price": "$2.4 million"
+      },
+      {
+        "player_id": 2,
+        "name": "Tamim Iqbal",
+        "country": "Bangladesh",
+        "image": "https://i.ibb.co.com/yYNnCrd/images.jpg",
+        "role": "Batsman",
+        "batting_type": "Right-hand bat",
+        "bowling_type": "Right-arm fast",
+        "bidding_price": "$1.8 million"
+      },
+      {
+        "player_id": 3,
+        "name": "Ben Stokes",
+        "country": "England",
+        "image": "https://i.ibb.co.com/MPYzLNg/6f3b4362417d30d3c3910d14ca601a1e.jpg",
+        "role": "All-rounder",
+        "batting_type": "Left-hand bat",
+        "bowling_type": "Right-arm medium fast",
+        "bidding_price": "$2.3 million"
+      },
+      {
+        "player_id": 4,
+        "name": "Jasprit Bumrah",
+        "country": "India",
+        "image": "https://i.ibb.co.com/MPYzLNg/6f3b4362417d30d3c3910d14ca601a1e.jpg",
+        "role": "Bowler",
+        "batting_type": "Right-hand bat",
+        "bowling_type": "Right-arm fast",
+        "bidding_price": "$1.6 million"
+      },
+      {
+        "player_id": 5,
+        "name": "Jos Buttler",
+        "country": "England",
+        "image": "https://i.ibb.co.com/MPYzLNg/6f3b4362417d30d3c3910d14ca601a1e.jpg",
+        "role": "Wicketkeeper-Batsman",
+        "batting_type": "Right-hand bat",
+        "bowling_type": "None",
+        "bidding_price": "$2.0 million"
+      },
+      {
+        "player_id": 6,
+        "name": "Rashid Khan",
+        "country": "Afghanistan",
+        "image": "https://i.ibb.co.com/MPYzLNg/6f3b4362417d30d3c3910d14ca601a1e.jpg",
+        "role": "Bowler",
+        "batting_type": "Right-hand bat",
+        "bowling_type": "Right-arm leg spin",
+        "bidding_price": "$1.9 million"
+      },
+      {
+        "player_id": 7,
+        "name": "David Warner",
+        "country": "Australia",
+        "image": "https://i.ibb.co.com/MPYzLNg/6f3b4362417d30d3c3910d14ca601a1e.jpg",
+        "role": "Batsman",
+        "batting_type": "Left-hand bat",
+        "bowling_type": "None",
+        "bidding_price": "$2.1 million"
+      },
+      {
+        "player_id": 8,
+        "name": "Kane Williamson",
+        "country": "New Zealand",
+        "image": "https://i.ibb.co.com/MPYzLNg/6f3b4362417d30d3c3910d14ca601a1e.jpg",
+        "role": "Batsman",
+        "batting_type": "Right-hand bat",
+        "bowling_type": "Right-arm offbreak",
+        "bidding_price": "$1.5 million"
+      },
+      {
+        "player_id": 9,
+        "name": "Andre Russell",
+        "country": "West Indies",
+        "image": "https://i.ibb.co.com/MPYzLNg/6f3b4362417d30d3c3910d14ca601a1e.jpg",
+        "role": "All-rounder",
+        "batting_type": "Right-hand bat",
+        "bowling_type": "Right-arm fast",
+        "bidding_price": "$2.5 million"
+      },
+      {
+        "player_id": 10,
+        "name": "Trent Boult",
+        "country": "New Zealand",
+        "image": "https://i.ibb.co.com/MPYzLNg/6f3b4362417d30d3c3910d14ca601a1e.jpg",
+        "role": "Bowler",
+        "batting_type": "Right-hand bat",
+        "bowling_type": "Left-arm fast medium",
+        "bidding_price": "$1.7 million"
+      }
+    ]
+  
+  
